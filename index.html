@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingrid | Engenheira de Software & Dev Full Stack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <nav>
+        <div class="logo">INGRID<span class="dot">.DEV</span></div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#agencia">DevCode</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+        <button class="menu-toggle" aria-label="Menu">☰</button>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="hero-greeting">Olá, eu sou a</p>
+                <h1 class="hero-name">Ingrid <span class="accent">Kauanny</span></h1>
+                <h2 class="hero-title"><span id="typing-text"></span><span class="cursor-blink">|</span></h2>
+                <p class="hero-bio">Transformo ideias em soluções digitais reais. Desenvolvo do back-end ao front-end com foco em performance, experiência do usuário e entregas que geram valor.</p>
+                <div class="hero-cta">
+                    <a href="#projetos" class="btn btn-primary magnetic-btn">Ver Projetos</a>
+                    <a href="#contato" class="btn btn-outline magnetic-btn">Fale Comigo</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-img-box tilt-card">
+                    <img src="eu.jpg" alt="Ingrid - Engenheira de Software" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Bacharelanda em Engenharia de Software, apaixonada por criar produtos digitais que resolvem problemas reais. Minha jornada começou com curiosidade, mas logo se tornou uma missão: unir código limpo, design intuitivo e estratégia de negócio.</p>
+                    <p>Trabalho com stack moderna, arquitetura escalável e tenho experiência real em projetos para clientes, do briefing ao deploy. Acredito que tecnologia deve ser acessível, impactante e bonita.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card tilt-card">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Projetos Entregues</span>
+                    </div>
+                    <div class="stat-card tilt-card">
+                        <span class="stat-number">Full stack</span>
+                        <span class="stat-label">Developer</span>
+                    </div>
+                    <div class="stat-card tilt-card">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Foco em Resultados</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">Projetos em Destaque</h2>
+            <div class="projects-grid">
+                <article class="project-card tilt-card">
+                    <div class="project-img">
+                        <img src="ingridlash.png" alt="Ingrid Lash">
+                    </div>
+                    <div class="project-info">
+                        <h3>Ingrid Lash</h3>
+                        <p>Site completo para área de estética com catálogo de serviços e agendamento intuitivo.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span><span>Firebase</span></div>
+                        <a href="https://ingridkauaany.github.io/IngridLash/" class="project-link">Ver Projeto →</a>
+                    </div>
+                </article>
+                <article class="project-card tilt-card">
+                    <div class="project-img">
+                        <img src="alissondetailer.jpeg" alt="Alisson Detailer">
+                    </div>
+                    <div class="project-info">
+                        <h3>Alisson Detailer</h3>
+                        <p>Landing page moderna para serviços automotivos, focada em conversão e design premium.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span><span>Responsive</span></div>
+                        <a href="https://alissondetailer.netlify.app/" class="project-link">Ver Projeto →</a>
+                    </div>
+                </article>
+                <article class="project-card tilt-card">
+                    <div class="project-img">
+                        <img src="leonciobarbearia.jpeg" alt="Leôncio Barbearia">
+                    </div>
+                    <div class="project-info">
+                        <h3>Leôncio Barbearia</h3>
+                        <p>Plataforma com sistema de agendamento, catálogo de serviços e integração direta com WhatsApp.</p>
+                        <div class="tags"><span>JS</span><span>Firebase</span><span>API</span><span>UI/UX</span></div>
+                        <a href="https://leonciobarbearia.netlify.app/" class="project-link">Ver Projeto →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="agencia" class="section agency reveal">
+        <div class="container">
+            <div class="agency-wrapper">
+                <div class="agency-badge">PROJETO PESSOAL ✨</div>
+                <h2 class="section-title agency-title">Agência DevCode</h2>
+                <div class="agency-content">
+                    <p class="agency-narrative">A DevCode não é só um projeto. Era meu sonho desde o primeiro "Hello World". Queria criar um espaço onde código, criatividade e estratégia se unissem para entregar soluções reais. Hoje, ela representa minha visão de futuro: tecnologia acessível, design intencional e impacto mensurável.</p>
+                    <p class="agency-narrative">É onde convergem minha paixão por engenharia de software, minha experiência com clientes e minha vontade de construir algo que transcenda linhas de código. A DevCode é a materialização do que acredito: que cada linha escrita pode transformar um negócio.</p>
+                    <div class="agency-cta">
+                        <a href="https://www.instagram.com/agenciadevcode?igsh=MW9oeThyaHczeHJ2bQ==" class="btn btn-glow magnetic-btn">Conheça a Agência</a>
+                        <a href="#contato" class="btn btn-outline magnetic-btn">Trabalhe Conosco</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">Stack & Habilidades</h2>
+            <div class="skills-grid">
+                <div class="skill-item">HTML5</div>
+                <div class="skill-item">CSS3 / Tailwind</div>
+                <div class="skill-item">JavaScript (ES6+)</div>
+                <div class="skill-item">React / Next.js</div>
+                <div class="skill-item">Node.js / Express</div>
+                <div class="skill-item">Firebase / Supabase</div>
+                <div class="skill-item">Git / GitHub</div>
+                <div class="skill-item">Netlify / Vercel</div>
+                <div class="skill-item">Figma / UI/UX</div>
+                <div class="skill-item">SQL / NoSQL</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">Vamos Conversar?</h2>
+            <div class="contact-wrapper">
+            <form action="https://formspree.io/f/mqenvdkn" method="POST" class="contact-form" id="contact-form">
+            <input type="text" name="nome" placeholder="Seu Nome" required>
+            <input type="email" name="email" placeholder="Seu E-mail" required>
+             <textarea name="mensagem" placeholder="Sua Mensagem" rows="5" required></textarea>
+  
+  <!-- Proteção anti-spam invisível -->
+  <input type="text" name="_gotcha" style="display:none">
+  
+  <button type="submit" class="btn btn-primary magnetic-btn">Enviar Mensagem</button>
+</form>
+                <div class="contact-info">
+                    <p>📧 ingrid.kauanny@icloud.com</p>
+                    <p>📱 (81) 99722-4426</p>
+                    <div class="social-links">
+                        <a href="https://br.linkedin.com/in/ingridkauaany" aria-label="LinkedIn">LinkedIn</a>
+                        <a href="https://github.com/ingridkauaany" aria-label="GitHub">GitHub</a>
+                        <a href="https://www.instagram.com/ingridkauaany?igsh=amFseDRiY3VrbzZ5&utm_source=qr" aria-label="Instagram">Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Ingrid Dev | Engenheira de Software. Feito com 💙 e muito café.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
